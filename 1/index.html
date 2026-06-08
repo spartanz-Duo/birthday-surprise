@@ -1,0 +1,163 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise <!DOCTYPE html>
+<html lang="en">
+<head>
+
+</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="intro"></div>
+
+<section id="lockScreen" class="scene active">
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+
+    <div class="photoBox">
+        <div class="polaroid">
+            <div class="ribbon">🎀</div>
+            <img src="images/photo.jpg" alt="Birthday Girl">
+            <h2 class="birthday">Happy Birthday</h2>
+            <h3 class="name">gurl</h3>
+            <p class="caption">Forever Smile ✨</p>
+        </div>
+    </div>
+
+    <div class="lockBox">
+        <div class="lockIcon">🔒</div>
+        <h2>Birthday Surprise</h2>
+        <p class="subtitle">Enter Passcode</p>
+        <div class="dots">
+            <span>○</span><span>○</span><span>○</span>
+            <span>○</span><span>○</span><span>○</span>
+        </div>
+
+        <div class="keypad">
+            <button class="key">1</button><button class="key">2</button><button class="key">3</button>
+            <button class="key">4</button><button class="key">5</button><button class="key">6</button>
+            <button class="key">7</button><button class="key">8</button><button class="key">9</button>
+            <button class="key">⌫</button><button class="key">0</button><button class="key">✓</button>
+        </div>
+        <p class="hint">❤️ Hint: It's a special day</p>
+        <p id="status"></p>
+    </div>
+</section>
+
+<section id="loadingScreen" class="scene">
+    <div class="floating-ribbons"></div>
+    
+    <div class="greeting-container">
+        <h1 class="script-greeting">hey gurl</h1>
+        <div class="heart-emoji">❤️</div>
+    </div>
+
+    <div class="cake-wrapper">
+        <div class="photo-style-cake">
+            <div class="candles-container">
+                <div class="photo-candle c1"><div class="photo-flame"></div></div>
+                <div class="photo-candle c2"><div class="photo-flame"></div></div>
+                <div class="photo-candle c3"><div class="photo-flame"></div></div>
+            </div>
+            <div class="cake-frosting-top">
+                <div class="sprinkle s1"></div>
+                <div class="sprinkle s2"></div>
+                <div class="sprinkle s3"></div>
+                <div class="sprinkle s4"></div>
+                <div class="drip-container">
+                    <div class="drip d1"></div>
+                    <div class="drip d2"></div>
+                    <div class="drip d3"></div>
+                    <div class="drip d4"></div>
+                    <div class="drip d5"></div>
+                </div>
+            </div>
+            <div class="cake-base-bottom">
+                <div class="cake-creme-line"></div>
+            </div>
+        </div>
+    </div>
+
+    <p class="loading-subtitle">LOADING YOUR EXQUISITE SURPRISE...</p>
+    
+    <div class="progress-track">
+        <div class="progress-fill"></div>
+    </div>
+    <p class="progress-counter">0%</p>
+</section>
+
+<section id="unlockScreen" class="scene">
+    <div class="unlock-animation">🔓</div>
+    <h1 class="unlock-title">Access Granted ❤️</h1>
+    <p class="unlock-message">Preparing something magical...</p>
+</section>
+
+<section id="finalScene" class="scene">
+    <div class="confetti"></div>
+    <div class="balloons">🎈 🎈 🎈 🎈 🎈</div>
+
+    <h1 class="final-title">Happy Birthday ❤️</h1>
+    <p class="final-message">
+        Wishing you endless happiness, beautiful memories and lots of smiles ✨
+    </p>
+
+    <div class="panda-container">
+        <div class="canvas-panda">
+            <div class="heart-decor left"></div>
+            <div class="heart-decor right"></div>
+
+            <div class="cloud-decor"></div>
+            <div class="cloud-decor-fix"></div>
+
+            <div class="kawaii-panda">
+                <div class="ear-k left"></div>
+                <div class="ear-k right"></div>
+
+                <div class="body-k"></div>
+
+                <div class="leg-k left"></div>
+                <div class="leg-k right"></div>
+                <div class="arm-k left"></div>
+                <div class="arm-k right"></div>
+
+                <div class="head-k">
+                    <div class="eye-patch-k left">
+                        <div class="eye-k"></div>
+                    </div>
+                    <div class="eye-patch-k right">
+                        <div class="eye-k"></div>
+                    </div>
+                    
+                    <div class="blush-k left"></div>
+                    <div class="blush-k right"></div>
+
+                    <div class="snout-k">
+                        <div class="nose-k"></div>
+                        <div class="mouth-k"></div>
+                    </div>
+                </div>
+
+                <div class="bowtie-k">
+                    <div class="bow-left"></div>
+                    <div class="bow-center"></div>
+                    <div class="bow-right"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="musicBtn">🎵 Play Birthday Music</button>
+</section>
+
+<audio id="hazardSound">
+    <source src="audio/error.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
